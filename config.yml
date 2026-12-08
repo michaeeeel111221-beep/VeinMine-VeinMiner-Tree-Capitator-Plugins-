@@ -1,0 +1,37 @@
+# true = harus sneak (tahan shift) supaya vein miner / tree capitator aktif.
+# false = selalu aktif tiap kali mining (pemain bisa matikan/hidupkan lewat /vm).
+require-sneak: false
+
+# Outline bercahaya di blok yang akan ikut pecah (hanya terlihat oleh pemain itu).
+outline:
+  enabled: true
+  # Jarak maksimal kursor ke blok (dalam blok).
+  range: 6
+  # Seberapa sering dicek (ticks, 20 tick = 1 detik). Perlu restart kalau diubah.
+  update-ticks: 4
+  # Warna cahaya (hex).
+  color: "#FFFF55"
+  # Blok yang dipakai sebagai bentuk outline. GLASS = kotak transparan, cuma garis tepinya kelihatan.
+  block: GLASS
+
+# Tambahan hunger per blok ekstra yang ikut pecah (vanilla = 0.005 per blok).
+extra-exhaustion-per-block: 0.005
+
+vein-miner:
+  enabled: true
+  # Maksimal blok per vein (termasuk blok yang kamu pecahkan langsung).
+  max-blocks: 64
+
+tree-capitator:
+  enabled: true
+  max-blocks: 128
+  # true = hanya pohon alami (ada daun yang tumbuh sendiri di dekatnya),
+  # jadi bangunan dari kayu buatan pemain nggak ikut tumbang.
+  natural-trees-only: true
+
+messages:
+  enabled: "<green>Vein miner & tree capitator <bold>aktif</bold>."
+  disabled: "<red>Vein miner & tree capitator <bold>nonaktif</bold>."
+  reloaded: "<yellow>Config di-reload."
+  player-only: "Perintah ini hanya bisa dipakai pemain."
+  no-permission: "<red>Kamu tidak punya izin."
