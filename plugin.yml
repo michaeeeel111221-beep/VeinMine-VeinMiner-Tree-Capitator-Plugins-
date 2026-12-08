@@ -1,0 +1,20 @@
+name: VeinMine
+version: '${project.version}'
+main: com.example.veinmine.VeinMinePlugin
+api-version: '1.21'
+description: Vein miner dan tree capitator untuk server survival
+authors: [Server]
+
+commands:
+  veinmine:
+    description: Aktif/nonaktifkan vein miner dan tree capitator untuk dirimu
+    aliases: [vm]
+    usage: /<command> [reload]
+
+permissions:
+  veinmine.use:
+    description: Boleh memakai vein miner dan tree capitator
+    default: true
+  veinmine.reload:
+    description: Boleh reload config
+    default: op
